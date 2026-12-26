@@ -7,6 +7,9 @@
 
  ![Project Starbeam Logo](img/starbeam_logo.PNG)
 
+
+▶️ **[Starbeam](https://youtube.com/shorts/3B4zblXfTak)**
+
 > **⚠️ LEGAL DISCLAIMER**: This tool is designed for **AUTHORIZED SECURITY TESTING ONLY**. Unauthorized use of RF jamming, WiFi deauthentication, or network analysis tools may violate federal, state, and local laws including but not limited to the Computer Fraud and Abuse Act (CFAA), FCC regulations, and similar laws in other countries. Users are solely responsible for compliance with all applicable laws and regulations. By using this software, you agree to use it only on networks and systems you own or have explicit written authorization to test.
 
 ## Project Starbeam: An Affordable Approach to Signal Intelligence for Security Applications
